@@ -260,3 +260,172 @@
     font-weight: 700;
 }
 
+.more-games-container{
+    min-height: 80vh;
+    width: 100%;
+    /* border: 5px solid red; */
+    background-image: url("/assets/moreGamesBanner.jpeg");
+    background-position: end;
+    background-repeat: no-repeat;
+    background-size: cover;
+    position: relative;
+}
+
+.overlay{
+    height: 500px;
+    width: 520px;
+    /* border: 5px solid white; */
+    position: absolute;
+    top: 50%;
+    left: 22%;
+    padding-left: 20px;
+    color: white;
+    transform: translate(-50%, -50%);
+}
+.overlay > img{
+    width: 80%;
+    margin-top: 50px;
+    /* margin-left: 20px; */
+}
+
+.overlay > h1{
+    font-weight: lighter;
+    margin-top: 60px;
+    letter-spacing: 2px;
+}
+
+.overlay > p{
+    margin-top: 30px;
+    color: #999999;
+    font-size: 16px;
+    line-height: 20px;
+    font-weight: 600;
+}
+
+.overlay > button{
+    background-color: white;
+    padding: 8px 20px;
+    border-radius: 20px;
+    border: 2px solid black;
+    outline: 2px solid black;
+    font-weight: 800;
+    margin-top: 30px;
+    cursor: pointer;
+    font-weight: 600;
+    margin-top: 30px;
+    transition: 0.2s;
+}
+
+.overlay > button:hover{
+    background-color: gainsboro;
+    border: 2px solid black;
+    outline: 2px solid white;
+}
+
+.studios-container{
+    min-height: 100vh;
+    background-color: white;
+    width: 100%;
+    /* border: 5px solid black; */
+    padding: 50px;
+
+}
+.studios-container > h1{
+    /* line-height: 1.5em; */
+    text-align: center;
+    font-weight: lighter;
+    letter-spacing: 1px;
+    font-size: 40px;
+}
+
+.studios-container > .grid1{
+    /* border: 2px solid red; */
+    padding: 20px;
+    width: 100%;
+    margin: 100px auto 20px auto;
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 16px;
+
+}
+.studios-container > .grid1 > div{
+    height: 500px;
+    width: 95%;
+    background-color: #eeeeee;
+    /* border: 1px solid black; */
+    padding: 48px;
+    display: flex;
+    flex-direction: column;
+
+}
+
+.studios-container > .grid1 > div > img{
+    height: 210px;
+    width: 100%;
+    object-fit: contain;
+}
+
+.studios-container > .grid1, .grid2 > div > p{
+    text-align: center;
+    font-weight: 400;
+    font-size: 16px;
+    line-height: 24px;
+    
+}
+
+.studios-container > .grid1 > div > a{
+    margin-top: auto;
+    text-align: center;
+}
+
+.studios-container > .grid2{
+    /* border: 2px solid red; */
+    /* padding: 20px; */
+    width: 100%;
+    margin: 100px auto 20px auto;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 16px;
+
+}
+
+.studios-container > .grid2 > div{
+    height: 600px;
+    width: 100%;
+    gap: 30px;
+    background-color: #eeeeee;
+    /* border: 1px solid black; */
+    padding: 48px;
+    display: flex;
+    flex-direction: column;
+}
+
+.studios-container > .grid2 > div > img{
+    height: 270px;
+    width: 100%;
+    object-fit: contain;
+}
+
+.studios-container > .grid2 > div > a{
+    margin-top: auto;
+    text-align: center;
+}
+
+.spiderman{
+    background-image: url("/assets/spiderMan.png");
+}
+
+.spiderman button:last-of-type{
+    color: white;
+    background-color: rgb(220,220, 220, 0.232);
+    border: 1px solid transparent;
+    outline: 1px solid transparent;
+    margin-left: 10px;
+}
+
+.spiderman button:last-of-type:hover{
+    border: 1px solid black;
+    outline: 2px solid rgb(220,220, 220, 0.232);
+}
+
+
